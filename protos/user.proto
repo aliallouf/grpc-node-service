@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package userservice;
+
+service User {
+  rpc GetUserInfo (UserRequest) returns (UserResponse) {}
+}
+
+message UserRequest {
+  string user_id = 1;
+}
+
+message UserResponse {
+  string name = 1;
+  string email = 2;
+}
